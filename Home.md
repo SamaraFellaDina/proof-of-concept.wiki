@@ -1,7 +1,7 @@
 Welcome to the proof-of-concept wiki!
 
 # Scroll door de wiki heen
-* [1. Analyse🔎]()
+* [1. Analyse🔎](https://github.com/SamaraFellaDina/proof-of-concept/wiki/1.-Analyse%F0%9F%94%8E)
 * [2. Ontwerpen✏️]()
 * [3. Bouwen🛠️]()
 * [4. Testen🧪]()
