@@ -26,4 +26,4 @@ Je kan de DOD ook in het [project board](https://github.com/users/SamaraFellaDin
 - [ ] Je toont aan dat je in de bouwfase verschillende methoden en technieken hebt ingezet om het ontwerp te realiseren
 - [ ] Je toont aan dat je in de integratiefase verschillende methoden en technieken hebt ingezet om je website live te zetten
 - [ ] Je toont aan dat je in de testfase verschillende methoden en technieken hebt ingezet om het ontwerp te testen en verbeteren
-- [ ] De code staat op Github en heeft een live url
+- [x] De code staat op Github en heeft een live url
