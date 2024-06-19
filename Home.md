@@ -10,10 +10,13 @@ Welcome to the proof-of-concept wiki!
   * [Iteratie proces]()
 
 ## Navigeer door deze Repository heen.
-* [Sprint review]()
-* [Issues]()
-* [Commits]()
-* [code conventies]()
+* [Project board](https://github.com/users/SamaraFellaDina/projects/11)
+  * [Iteraties](https://github.com/users/SamaraFellaDina/projects/11/views/2)
+* [Issues](https://github.com/SamaraFellaDina/proof-of-concept/issues)
+* [commits](https://github.com/fdnd-task/proof-of-concept/compare/main...SamaraFellaDina:proof-of-concept:main)
+* [pull-requests](https://github.com/fdnd-task/proof-of-concept/pulls)
+* [Sprint review](https://github.com/SamaraFellaDina/proof-of-concept/wiki/4.-Testen%F0%9F%A7%AA#sprint-review)
+
 
 # DOD
 - [ ] Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je werk gedocumenteerd in de Readme en Wiki
