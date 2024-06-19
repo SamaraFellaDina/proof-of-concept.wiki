@@ -6,8 +6,6 @@ Welcome to the proof-of-concept wiki!
 * [3. Bouwen🛠️](https://github.com/SamaraFellaDina/proof-of-concept/wiki/3.-Bouwen%F0%9F%9B%A0%EF%B8%8F)
 * [4. Testen🧪](https://github.com/SamaraFellaDina/proof-of-concept/wiki/4.-Testen%F0%9F%A7%AA)
 * [5. Integreren📈](https://github.com/SamaraFellaDina/proof-of-concept/wiki/5.-Integreren%F0%9F%93%88)
-* [Project board]()
-  * [Iteratie proces]()
 
 ## Navigeer door deze Repository heen.
 * [Project board](https://github.com/users/SamaraFellaDina/projects/11)
