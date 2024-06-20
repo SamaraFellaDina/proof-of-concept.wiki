@@ -19,7 +19,7 @@ Welcome to the proof-of-concept wiki!
 # DOD
 Je kan de DOD ook in het [project board](https://github.com/users/SamaraFellaDina/projects/11/views/6?filterQuery=label%3ADOD) vinden.
 - [x] Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je werk gedocumenteerd in de Readme en Wiki
-- [x]Je toont aan dat je in de analysefase verschillende methoden en technieken hebt ingezet om te inventariseren wat er moet gebeuren
+- [x] Je toont aan dat je in de analysefase verschillende methoden en technieken hebt ingezet om te inventariseren wat er moet gebeuren
 - [x] Je toont aan dat je in de ontwerpfase verschillende methoden en technieken hebt ingezet die ervoor zorgen dat je precies weet wat je moet bouwen
 - [x] Je toont aan dat je in de bouwfase verschillende methoden en technieken hebt ingezet om het ontwerp te realiseren
 - [x] Je toont aan dat je in de integratiefase verschillende methoden en technieken hebt ingezet om je website live te zetten
